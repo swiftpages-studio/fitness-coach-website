@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALEX CARTER | SHATTER YOUR LIMITS</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Anton (Display) and Inter (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --orange: #FF6321;
+            --black: #0A0A0A;
+            --white: #F5F5F5;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--black);
+            color: var(--white);
+        }
+        .font-display {
+            font-family: 'Anton', sans-serif;
+            text-transform: uppercase;
+        }
+        .accent-text {
+            color: var(--orange);
+        }
+        .accent-bg {
+            background-color: var(--orange);
+        }
+        .accent-border {
+            border-color: var(--orange);
+        }
+        /* Custom hover effect for brutalist buttons */
+        .btn-brutal {
+            transition: all 0.2s ease;
+            border: 2px solid var(--orange);
+        }
+        .btn-brutal:hover {
+            background-color: var(--orange);
+            color: var(--black);
+            transform: translate(-4px, -4px);
+            box-shadow: 4px 4px 0px var(--white);
+        }
+        /* Marquee animation */
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-track {
+            display: flex;
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        orange: '#FF6321',
+                        dark: '#0A0A0A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-display text-2xl tracking-tighter">ALEX <span class="accent-text">CARTER</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest">
+                <a href="#about" class="hover:text-orange transition-colors">About</a>
+                <a href="#services" class="hover:text-orange transition-colors">Services</a>
+                <a href="#results" class="hover:text-orange transition-colors">Results</a>
+                <a href="#contact" class="hover:text-orange transition-colors">Join Now</a>
+            </div>
+            <button class="md:hidden text-white" id="menu-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop" 
+                 alt="Fitness Background" 
+                 class="w-full h-full object-cover opacity-40 grayscale"
+                 referrerpolicy="no-referrer">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-dark"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-4xl">
+                <h1 class="font-display text-7xl md:text-9xl leading-[0.85] mb-6 animate-pulse">
+                    SHATTER YOUR <br>
+                    <span class="accent-text">LIMITS.</span>
+                </h1>
+                <p class="text-xl md:text-2xl font-light mb-10 max-w-2xl text-white/80 leading-relaxed">
+                    Elite performance coaching for those who refuse to settle. No shortcuts. No excuses. Just pure, unadulterated results.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="btn-brutal px-10 py-5 font-display text-2xl inline-block text-center">
+                        START YOUR JOURNEY
+                    </a>
+                    <a href="#services" class="px-10 py-5 border border-white/20 font-display text-2xl hover:bg-white hover:text-dark transition-all inline-block text-center">
+                        VIEW PROGRAMS
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Element -->
+        <div class="absolute bottom-10 right-10 hidden lg:block">
+            <div class="text-[200px] font-display opacity-5 leading-none select-none">GRIND</div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="bg-orange py-4 overflow-hidden border-y-2 border-dark">
+        <div class="marquee-track font-display text-4xl text-dark whitespace-nowrap">
+            <span class="mx-8">STRENGTH</span>
+            <span class="mx-8">DISCIPLINE</span>
+            <span class="mx-8">RESILIENCE</span>
+            <span class="mx-8">POWER</span>
+            <span class="mx-8">STRENGTH</span>
+            <span class="mx-8">DISCIPLINE</span>
+            <span class="mx-8">RESILIENCE</span>
+            <span class="mx-8">POWER</span>
+            <span class="mx-8">STRENGTH</span>
+            <span class="mx-8">DISCIPLINE</span>
+            <span class="mx-8">RESILIENCE</span>
+            <span class="mx-8">POWER</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-dark">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-full h-full border-2 border-orange z-0"></div>
+                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=2070&auto=format&fit=crop" 
+                     alt="Alex Carter" 
+                     class="relative z-10 w-full aspect-[4/5] object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                     referrerpolicy="no-referrer">
+            </div>
+            <div>
+                <h2 class="font-display text-5xl mb-8">THE <span class="accent-text">COACH</span></h2>
+                <p class="text-lg text-white/70 mb-6 leading-relaxed">
+                    I'm Alex Carter, and I don't believe in "trying." I believe in doing. With over 12 years of experience in high-performance athletics and metabolic conditioning, I've helped hundreds of individuals transform their bodies and minds.
+                </p>
+                <p class="text-lg text-white/70 mb-10 leading-relaxed">
+                    My approach is simple: science-backed training, precision nutrition, and a mental framework that makes failure impossible. We don't just build muscle; we build character.
+                </p>
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <div class="text-4xl font-display accent-text">12+</div>
+                        <div class="text-xs uppercase tracking-widest font-bold opacity-50">Years Experience</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-display accent-text">500+</div>
+                        <div class="text-xs uppercase tracking-widest font-bold opacity-50">Lives Changed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="font-display text-6xl mb-4">CHOOSE YOUR <span class="accent-text">BATTLE</span></h2>
+                <div class="h-1 w-24 bg-orange mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group p-10 border border-white/10 bg-dark hover:border-orange transition-all duration-300">
+                    <div class="mb-8 text-orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-3xl mb-4">PERSONAL TRAINING</h3>
+                    <p class="text-white/60 mb-8">One-on-one high-intensity sessions designed specifically for your goals. Real-time form correction and maximal push.</p>
+                    <ul class="space-y-3 text-sm font-bold uppercase tracking-tighter mb-10">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Customized Workouts</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Body Composition Tracking</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Elite Gym Access</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group p-10 border border-white/10 bg-dark hover:border-orange transition-all duration-300">
+                    <div class="mb-8 text-orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-3xl mb-4">ONLINE COACHING</h3>
+                    <p class="text-white/60 mb-8">Train anywhere in the world with my custom app. Weekly check-ins, video analysis, and 24/7 support.</p>
+                    <ul class="space-y-3 text-sm font-bold uppercase tracking-tighter mb-10">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>App-Based Programming</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Weekly Video Calls</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Global Community</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group p-10 border border-white/10 bg-dark hover:border-orange transition-all duration-300">
+                    <div class="mb-8 text-orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-3xl mb-4">NUTRITION PLANNING</h3>
+                    <p class="text-white/60 mb-8">Fuel your performance. No starvation diets. Just macro-precise planning that fits your lifestyle.</p>
+                    <ul class="space-y-3 text-sm font-bold uppercase tracking-tighter mb-10">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Macro Optimization</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Supplement Guide</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-orange mr-3"></span>Recipe Database</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-24 bg-dark">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-display text-6xl mb-16 text-center">THE <span class="accent-text">PROOF</span></h2>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Success Story 1 -->
+                <div class="space-y-6">
+                    <div class="relative aspect-square overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop" 
+                             alt="Transformation 1" 
+                             class="w-full h-full object-cover grayscale group-hover:scale-110 transition-transform duration-500"
+                             referrerpolicy="no-referrer">
+                        <div class="absolute bottom-0 left-0 bg-orange text-dark font-display text-xl px-4 py-2">-25 LBS</div>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-2xl">MARK S.</h4>
+                        <p class="text-white/50 italic">"Alex pushed me past limits I didn't know I had. My energy levels are at an all-time high."</p>
+                    </div>
+                </div>
+
+                <!-- Success Story 2 -->
+                <div class="space-y-6">
+                    <div class="relative aspect-square overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=2069&auto=format&fit=crop" 
+                             alt="Transformation 2" 
+                             class="w-full h-full object-cover grayscale group-hover:scale-110 transition-transform duration-500"
+                             referrerpolicy="no-referrer">
+                        <div class="absolute bottom-0 left-0 bg-orange text-dark font-display text-xl px-4 py-2">+15 LBS MUSCLE</div>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-2xl">SARAH L.</h4>
+                        <p class="text-white/50 italic">"The nutrition plan was the game changer. I'm stronger and leaner than I've ever been."</p>
+                    </div>
+                </div>
+
+                <!-- Success Story 3 -->
+                <div class="space-y-6">
+                    <div class="relative aspect-square overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1974&auto=format&fit=crop" 
+                             alt="Transformation 3" 
+                             class="w-full h-full object-cover grayscale group-hover:scale-110 transition-transform duration-500"
+                             referrerpolicy="no-referrer">
+                        <div class="absolute bottom-0 left-0 bg-orange text-dark font-display text-xl px-4 py-2">ELITE ATHLETE</div>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-2xl">DAVID R.</h4>
+                        <p class="text-white/50 italic">"From amateur to podium. Alex's programming is world-class. The discipline is unmatched."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-orange text-dark">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-display text-6xl mb-16 text-center">VOICES OF THE <span class="text-white">GRIND</span></h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="border-2 border-dark p-8">
+                    <div class="flex mb-4">
+                        <span class="text-2xl">★★★★★</span>
+                    </div>
+                    <p class="font-bold text-lg mb-4">"Best investment I've ever made in myself. Period."</p>
+                    <p class="text-sm uppercase tracking-widest">— Jason T., CEO</p>
+                </div>
+                <div class="border-2 border-dark p-8">
+                    <div class="flex mb-4">
+                        <span class="text-2xl">★★★★★</span>
+                    </div>
+                    <p class="font-bold text-lg mb-4">"Alex doesn't just train your body, he trains your mind."</p>
+                    <p class="text-sm uppercase tracking-widest">— Elena V., Athlete</p>
+                </div>
+                <div class="border-2 border-dark p-8">
+                    <div class="flex mb-4">
+                        <span class="text-2xl">★★★★★</span>
+                    </div>
+                    <p class="font-bold text-lg mb-4">"The online coaching is so seamless, it feels like he's right there."</p>
+                    <p class="text-sm uppercase tracking-widest">— Mike K., Engineer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-dark">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="font-display text-7xl mb-8">JOIN THE <br><span class="accent-text">ELITE.</span></h2>
+                <p class="text-xl text-white/60 mb-12">Stop waiting for the "right time." The right time is now. Fill out the form and I'll reach out within 24 hours to schedule your strategy call.</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-white/5 flex items-center justify-center mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <span class="font-bold">COACH@ALEXCARTER.FIT</span>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-white/5 flex items-center justify-center mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <span class="font-bold">LOS ANGELES, CA / GLOBAL ONLINE</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-zinc-900 p-10 border border-white/10">
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest font-bold mb-2 opacity-50">Full Name</label>
+                        <input type="text" class="w-full bg-dark border border-white/10 p-4 focus:border-orange outline-none transition-all" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest font-bold mb-2 opacity-50">Email Address</label>
+                        <input type="email" class="w-full bg-dark border border-white/10 p-4 focus:border-orange outline-none transition-all" placeholder="john@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest font-bold mb-2 opacity-50">Goal</label>
+                        <select class="w-full bg-dark border border-white/10 p-4 focus:border-orange outline-none transition-all">
+                            <option>Fat Loss</option>
+                            <option>Muscle Gain</option>
+                            <option>Athletic Performance</option>
+                            <option>General Health</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest font-bold mb-2 opacity-50">Message</label>
+                        <textarea rows="4" class="w-full bg-dark border border-white/10 p-4 focus:border-orange outline-none transition-all" placeholder="Tell me about your journey..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full btn-brutal py-5 font-display text-2xl">
+                        SEND MESSAGE
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 bg-dark">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="font-display text-2xl tracking-tighter">ALEX <span class="accent-text">CARTER</span></div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-orange transition-colors">INSTAGRAM</a>
+                <a href="#" class="hover:text-orange transition-colors">YOUTUBE</a>
+                <a href="#" class="hover:text-orange transition-colors">TWITTER</a>
+            </div>
+            <div class="text-xs opacity-50 uppercase tracking-widest">
+                &copy; 2026 ALEX CARTER FITNESS. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        menuBtn.addEventListener('click', () => {
+            alert('Mobile menu navigation would open here. For this demo, please use the desktop view or scroll.');
+        });
+    </script>
+</body>
+</html>
